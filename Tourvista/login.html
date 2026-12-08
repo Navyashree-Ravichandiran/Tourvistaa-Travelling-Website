@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TOURVISTAA | Login</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="login.css">
+
+</head>
+
+
+<body>
+
+    <!-- ================= LOGIN PAGE ================= -->
+
+    <main class="login-page">
+
+        <!-- Left Side -->
+
+        <div class="login-left">
+
+            <div class="login-overlay"></div>
+
+            <div class="login-brand">
+
+                <a href="index.html">
+                    TOURVISTAA
+                </a>
+
+                <p>
+                    Explore beyond imagination.
+                </p>
+
+            </div>
+
+
+            <div class="login-quote">
+
+                <span>TRAVEL • EXPLORE • DISCOVER</span>
+
+                <h1>
+                    Your next adventure
+                    <br>
+                    starts here.
+                </h1>
+
+                <p>
+                    Discover beautiful destinations,
+                    unforgettable experiences and
+                    journeys made just for you.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Side -->
+
+        <div class="login-right">
+
+            <div class="login-box">
+
+                <div class="mobile-logo">
+                    TOURVISTAA
+                </div>
+
+
+                <div class="login-heading">
+
+                    <span>WELCOME BACK</span>
+
+                    <h2>
+                        Login to your account
+                    </h2>
+
+                    <p>
+                        Continue your journey with TOURVISTAA.
+                    </p>
+
+                </div>
+
+
+                <!-- Login Form -->
+
+                <form onsubmit="loginUser(event)">
+
+                    <div class="login-input">
+
+                        <label>
+                            Email Address
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="loginEmail"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="login-input">
+
+                        <label>
+                            Password
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword()"
+                            >
+
+                                <i
+                                    class="fa-regular fa-eye"
+                                    id="eyeIcon"
+                                ></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="login-options">
+
+                        <label class="remember-me">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                            >
+
+                            <span>
+                                Remember me
+                            </span>
+
+                        </label>
+
+
+                        <a href="forget.html">
+    Forgot Password?
+</a>
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="login-submit"
+                    >
+
+                        Login
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <div class="login-divider">
+
+                    <span>OR</span>
+
+                </div>
+
+
+                <div class="social-login">
+
+                    <button type="button">
+                        <i class="fa-brands fa-google"></i>
+                        Continue with Google
+                    </button>
+
+                </div>
+
+
+                <p class="signup-text">
+
+                    Don't have an account?
+                <a href="signup.html">
+                    Create Account
+                </a> 
+
+                </p>
+
+
+                <a
+                    href="index.html"
+                    class="back-home"
+                >
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back to Home
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Login JavaScript -->
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TOURVISTAA | Explore Beyond</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <span>TOUR</span>VISTAA
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="user-area" id="userArea">
+
+    <span class="welcome-user" id="welcomeUser"></span>
+
+    <button class="logout-btn" onclick="logoutUser()">
+        Logout
+    </button>
+
+</div>
+
+<a href="login.html" class="login-btn" id="loginButton">
+    Login
+</a>
+
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="hero-tag">
+                TRAVEL MADE SIMPLE
+            </p>
+
+            <h1>
+                Find Your Next<br>
+                <span>Adventure</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover inspiring destinations and thoughtfully planned
+                holidays with TOURVISTAA.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn primary-btn">
+                    Explore Destinations
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#packages" class="btn glass-btn">
+                    View Packages
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                alt="Beautiful mountain destination">
+
+            <div class="experience-card">
+                <strong>10+</strong>
+                <span>Years of<br>Experience</span>
+            </div>
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">
+                <span></span> ABOUT TOURVISTAA
+            </p>
+
+            <h2>
+                Your Journey Begins
+                <em>Here</em>
+            </h2>
+
+            <p>
+                At TOURVISTAA, we believe travel is more than visiting
+                places. It is about experiencing new cultures, meeting
+                amazing people and creating memories that stay forever.
+            </p>
+
+            <p>
+                From peaceful beaches and beautiful mountains to vibrant
+                cities, we help you discover the world your way.
+            </p>
+
+            <div class="about-features">
+
+                <div>
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <span>50+ Destinations</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <span>Safe & Trusted</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <span>24/7 Support</span>
+                </div>
+
+            </div>
+
+            <a href="#destinations" class="text-btn">
+                Discover More
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATIONS -->
+    <section class="destinations section-padding" id="destinations">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">
+                    <span></span> EXPLORE THE WORLD
+                </p>
+
+                <h2>Top <em>Destinations</em></h2>
+            </div>
+
+            <a href="#packages" class="view-all">
+                Explore curated trips
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+            <div class="destination-card large-card">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85"
+                    alt="Paris">
+
+                <div class="destination-info">
+                    <span>France</span>
+                    <h3>Paris</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> City of Love</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=85"
+                    alt="Dubai">
+
+                <div class="destination-info">
+                    <span>UAE</span>
+                    <h3>Dubai</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Luxury & Adventure</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=85"
+                    alt="Manali">
+
+                <div class="destination-info">
+                    <span>India</span>
+                    <h3>Manali</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Mountains & Nature</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85"
+                    alt="Maldives">
+
+                <div class="destination-info">
+                    <span>Maldives</span>
+                    <h3>Maldives</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Tropical Paradise</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"
+                    alt="Bali">
+
+                <div class="destination-info">
+                    <span>Indonesia</span>
+                    <h3>Bali</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Island Escape</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=85"
+                    alt="Agra">
+
+                <div class="destination-info">
+                    <span>India</span>
+                    <h3>Agra</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Historical Wonder</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"
+                    alt="Kyoto, Japan">
+
+                <div class="destination-info">
+                    <span>Japan</span>
+                    <h3>Kyoto</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Temples & Traditions</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=85"
+                    alt="Swiss Alps">
+
+                <div class="destination-info">
+                    <span>Switzerland</span>
+                    <h3>Swiss Alps</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Alpine Views</p>
+                </div>
+
+                <div class="card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us">
+
+        <div class="why-content">
+
+            <p class="section-label light">
+                <span></span> WHY CHOOSE US
+            </p>
+
+            <h2>
+                Travel More.<br>
+                <em>Worry Less.</em>
+            </h2>
+
+            <p>
+                We take care of every detail so you can focus on
+                enjoying your journey.
+            </p>
+
+        </div>
+
+        <div class="why-cards">
+
+            <div class="why-card">
+                <i class="fa-solid fa-compass"></i>
+                <h3>Expert Planning</h3>
+                <p>Perfect itineraries designed by travel experts.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fa-solid fa-wallet"></i>
+                <h3>Best Prices</h3>
+                <p>Premium experiences at affordable prices.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Trusted Travel</h3>
+                <p>Your safety and comfort are our priority.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fa-solid fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>We are always here whenever you need us.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PACKAGES -->
+    <section class="packages section-padding" id="packages">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">
+                    <span></span> PLAN YOUR ESCAPE
+                </p>
+
+                <h2>Popular Tour <em>Packages</em></h2>
+            </div>
+
+            <a href="#contact" class="view-all">
+                Plan a custom trip
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="package-grid">
+
+            <div class="package-card">
+
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=85"
+                        alt="Paris">
+
+                    <span class="package-tag">Popular</span>
+                </div>
+
+                <div class="package-body">
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i> Paris, France
+                    </div>
+
+                    <h3>Romantic Paris Escape</h3>
+
+                    <p class="package-details">
+                        <i class="fa-regular fa-clock"></i> 3 Days / 2 Nights
+                    </p>
+
+                    <div class="package-bottom">
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹19,999</strong>
+                        </div>
+
+                        <button onclick="bookPackage('Paris')">
+                            Book <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="package-card">
+
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=85"
+                        alt="Maldives">
+
+                    <span class="package-tag">Best Seller</span>
+                </div>
+
+                <div class="package-body">
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i> Maldives
+                    </div>
+
+                    <h3>Maldives Paradise</h3>
+
+                    <p class="package-details">
+                        <i class="fa-regular fa-clock"></i> 4 Days / 3 Nights
+                    </p>
+
+                    <div class="package-bottom">
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹24,999</strong>
+                        </div>
+
+                        <button onclick="bookPackage('Maldives')">
+                            Book <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="package-card">
+
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=85"
+                        alt="Agra">
+
+                    <span class="package-tag">Heritage</span>
+                </div>
+
+                <div class="package-body">
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i> Agra, India
+                    </div>
+
+                    <h3>Royal Agra Experience</h3>
+
+                    <p class="package-details">
+                        <i class="fa-regular fa-clock"></i> 3 Days / 2 Nights
+                    </p>
+
+                    <div class="package-bottom">
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹8,999</strong>
+                        </div>
+
+                        <button onclick="bookPackage('Agra')">
+                            Book <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="package-card">
+
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=85"
+                        alt="Manali">
+
+                    <span class="package-tag">Adventure</span>
+                </div>
+
+                <div class="package-body">
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i> Manali, India
+                    </div>
+
+                    <h3>Himalayan Adventure</h3>
+
+                    <p class="package-details">
+                        <i class="fa-regular fa-clock"></i> 5 Days / 4 Nights
+                    </p>
+
+                    <div class="package-bottom">
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹16,999</strong>
+                        </div>
+
+                        <button onclick="bookPackage('Manali')">
+                            Book <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATS -->
+    <section class="stats">
+
+        <div class="stat">
+            <i class="fa-solid fa-earth-americas"></i>
+            <strong>50+</strong>
+            <span>Destinations</span>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-users"></i>
+            <strong>10K+</strong>
+            <span>Happy Travelers</span>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-suitcase-rolling"></i>
+            <strong>500+</strong>
+            <span>Tour Packages</span>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.9/5</strong>
+            <span>Traveler Rating</span>
+        </div>
+
+    </section>
+
+<!-- ================= DESTINATION SEARCH RESULT ================= -->
+
+<section
+    class="search-results-section"
+    id="searchResults"
+    style="display:none;"
+>
+
+    <div class="search-results-container">
+
+        <div class="search-result-heading">
+
+            <p class="section-label">
+                <span></span>
+                DESTINATION DETAILS
+            </p>
+
+            <h2 id="resultTitle">
+                Explore Your Destination
+            </h2>
+
+            <p id="resultSubtitle">
+                Discover beautiful places around the world.
+            </p>
+
+        </div>
+
+
+        <div class="destination-result-card">
+
+            <!-- IMAGE -->
+
+            <div class="result-image">
+
+                <img
+                    id="resultImage"
+                    src=""
+                    alt="Destination Image"
+                >
+
+            </div>
+
+
+            <!-- DETAILS -->
+
+            <div class="result-content">
+
+                <span
+                    class="result-location"
+                    id="resultLocation"
+                >
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    India
+
+                </span>
+
+
+                <h2 id="resultPlace">
+                    Ooty
+                </h2>
+
+
+                <p id="resultDescription">
+                    Explore this beautiful destination.
+                </p>
+
+
+                <!-- INFO -->
+
+                <div class="result-info">
+
+
+                    <div class="result-info-item">
+
+                        <i class="fa-regular fa-calendar"></i>
+
+                        <div>
+
+                            <strong>
+                                Best Time
+                            </strong>
+
+                            <span id="resultBestTime">
+                                October - June
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="result-info-item">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <div>
+
+                            <strong>
+                                Rating
+                            </strong>
+
+                            <span id="resultRating">
+                                4.8 / 5
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="result-info-item">
+
+                        <i class="fa-solid fa-camera"></i>
+
+                        <div>
+
+                            <strong>
+                                Famous For
+                            </strong>
+
+                            <span id="resultFamous">
+                                Nature & Mountains
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- BUTTONS -->
+
+                <div class="result-buttons">
+
+                    <button
+                        class="explore-btn"
+                        id="exploreButton"
+                    >
+
+                        Explore More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+
+                    <button
+                        class="result-book-btn"
+                        id="resultBookButton"
+                    >
+
+                        Book Now
+
+                        <i class="fa-solid fa-plane"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- REVIEWS -->
+    <section class="reviews section-padding" id="reviews">
+
+        <div class="center-heading">
+
+            <p class="section-label">
+                <span></span> TRAVELER STORIES <span></span>
+            </p>
+
+            <h2>What Our Travelers <em>Say</em></h2>
+
+            <p>
+                Real experiences from people who explored the world with us.
+            </p>
+
+        </div>
+
+
+        <div class="review-grid">
+
+            <div class="review-card">
+
+                <div class="quote">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "TOURVISTAA made our Maldives trip absolutely
+                    unforgettable. Everything was perfectly organized!"
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">S</div>
+                    <div>
+                        <h4>Sai Navya</h4>
+                        <span>Chennai, India</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="review-card featured-review">
+
+                <div class="quote">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "The booking process was super easy and the support
+                    team was available whenever we needed them."
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">P</div>
+                    <div>
+                        <h4>Priya Sharma</h4>
+                        <span>Bangalore, India</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="quote">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Amazing destinations, beautiful hotels and a
+                    wonderful overall experience. Highly recommended!"
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">K</div>
+                    <div>
+                        <h4>Kiruthiga</h4>
+                        <span>Coimbatore, India</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <div class="newsletter-content">
+
+            <p class="section-label light">
+                <span></span> STAY INSPIRED
+            </p>
+
+            <h2>
+                Get Travel Inspiration<br>
+                <em>in Your Inbox</em>
+            </h2>
+
+            <p>
+                Subscribe for exclusive deals, travel tips and
+                destination inspiration.
+            </p>
+
+            <form onsubmit="subscribeNewsletter(event)">
+
+                <input type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button type="submit">
+                    Subscribe
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section-padding" id="contact">
+
+        <div class="contact-heading">
+
+            <p class="section-label">
+                <span></span> GET IN TOUCH
+            </p>
+
+            <h2>Let's Plan Your <em>Next Journey</em></h2>
+
+            <p>
+                Have a question or need help planning your trip?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <small>Visit Us</small>
+                        <p>Chennai, Tamil Nadu,<br>India</p>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <small>Call Us</small>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <small>Email Us</small>
+                        <p>hello@tourvistaa.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <form class="contact-form" onsubmit="sendMessage(event)">
+
+                <div class="form-row">
+
+                    <input type="text"
+                        placeholder="Your Name"
+                        required>
+
+                    <input type="email"
+                        placeholder="Your Email"
+                        required>
+
+                </div>
+
+                <input type="text"
+                    placeholder="Subject"
+                    required>
+
+                <textarea
+                    placeholder="Tell us about your dream destination..."
+                    rows="6"
+                    required></textarea>
+
+                <button type="submit" class="form-btn">
+                    Send Message
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    <span>TOUR</span>VISTAA
+                </a>
+
+                <p>
+                    Explore the world. Discover yourself.
+                    Create memories that last forever.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Company</h3>
+
+                <a href="#about">About Us</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Tour Packages</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Support</h3>
+
+                <a href="#contact">Help Center</a>
+                <a href="#contact">FAQs</a>
+                <a href="mailto:hello@tourvistaa.com">Email Support</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TOURVISTAA. All Rights Reserved.
+            </p>
+
+            <p>
+                Made with <i class="fa-solid fa-heart"></i> for travelers
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+
+
+
+</body>
+</html>
